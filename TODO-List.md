@@ -1,0 +1,4 @@
+- Add Updates
+- Fix retarded splash screen
+- Add some downloads
+- Add some settings
